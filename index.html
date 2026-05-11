@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rithify - Web Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="logo">
+                <i class="fab fa-spotify"></i>
+                <span>Rithify</span>
+            </div>
+            
+            <div class="nav-links">
+                <a href="#" class="nav-item active">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-search"></i>
+                    <span>Search</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-book-open"></i>
+                    <span>Your Library</span>
+                </a>
+            </div>
+
+            <div class="nav-links mt-4">
+                <a href="#" class="nav-item">
+                    <div class="icon-box create-playlist">
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <span>Create Playlist</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <div class="icon-box liked-songs">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <span>Liked Songs</span>
+                </a>
+            </div>
+
+            <hr class="divider">
+
+            <div class="playlists">
+                <ul>
+                    <li>Indian Classical Fusion</li>
+                    <li>Focus Mix</li>
+                    <li>Chill Vibes</li>
+                    <li>Coding Mode</li>
+                    <li>Top Hits 2026</li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="nav-arrows">
+                    <button class="arrow-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="arrow-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="user-actions">
+                    <button class="upgrade-btn">Explore Premium</button>
+                    <button class="install-btn"><i class="far fa-arrow-alt-circle-down"></i> Install App</button>
+                    <button class="user-btn"><i class="far fa-user"></i></button>
+                </div>
+            </header>
+
+            <div class="content-scroll">
+                <div class="greeting-section">
+                    <h2>Good evening</h2>
+                    <div class="recent-grid">
+                        <div class="recent-card playing" id="play-pavazha-malli">
+                            <img src="cover.png" alt="Pavazha Malli">
+                            <span class="card-title">Pavazha Malli</span>
+                            <button class="play-btn-small"><i class="fas fa-play"></i></button>
+                        </div>
+                        <div class="recent-card">
+                            <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&w=300&q=80" alt="Mix 1">
+                            <span class="card-title">Daily Mix 1</span>
+                            <button class="play-btn-small"><i class="fas fa-play"></i></button>
+                        </div>
+                        <div class="recent-card">
+                            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=300&q=80" alt="Mix 2">
+                            <span class="card-title">Discover Weekly</span>
+                            <button class="play-btn-small"><i class="fas fa-play"></i></button>
+                        </div>
+                        <div class="recent-card">
+                            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=300&q=80" alt="Mix 3">
+                            <span class="card-title">Release Radar</span>
+                            <button class="play-btn-small"><i class="fas fa-play"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-header">
+                        <h2>Made For You</h2>
+                        <a href="#" class="show-all">Show all</a>
+                    </div>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <div class="card-img-wrapper">
+                                <img src="cover.png" alt="Pavazha Malli">
+                                <button class="play-btn-large"><i class="fas fa-play"></i></button>
+                            </div>
+                            <h3 class="card-title">Pavazha Malli</h3>
+                            <p class="card-desc">KoshalWorld.Com</p>
+                        </div>
+                        <div class="card">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&w=300&q=80" alt="Cover">
+                                <button class="play-btn-large"><i class="fas fa-play"></i></button>
+                            </div>
+                            <h3 class="card-title">Daily Mix 1</h3>
+                            <p class="card-desc">Catch up on the latest tunes.</p>
+                        </div>
+                        <div class="card">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=300&q=80" alt="Cover">
+                                <button class="play-btn-large"><i class="fas fa-play"></i></button>
+                            </div>
+                            <h3 class="card-title">Daily Mix 2</h3>
+                            <p class="card-desc">Your favorite artists mixed.</p>
+                        </div>
+                        <div class="card">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=300&q=80" alt="Cover">
+                                <button class="play-btn-large"><i class="fas fa-play"></i></button>
+                            </div>
+                            <h3 class="card-title">Daily Mix 3</h3>
+                            <p class="card-desc">Discover new music today.</p>
+                        </div>
+                        <div class="card">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=300&q=80" alt="Cover">
+                                <button class="play-btn-large"><i class="fas fa-play"></i></button>
+                            </div>
+                            <h3 class="card-title">Daily Mix 4</h3>
+                            <p class="card-desc">Relax and unwind with this.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Player Bar -->
+        <footer class="player-bar">
+            <!-- Now Playing info -->
+            <div class="now-playing">
+                <img src="cover.png" alt="Pavazha Malli Cover" class="np-cover">
+                <div class="np-info">
+                    <div class="np-title">Pavazha Malli</div>
+                    <div class="np-artist">KoshalWorld.Com</div>
+                </div>
+                <button class="icon-btn active-green"><i class="fas fa-heart"></i></button>
+                <button class="icon-btn"><i class="fas fa-compress-alt"></i></button>
+            </div>
+
+            <!-- Player Controls -->
+            <div class="player-controls">
+                <div class="control-buttons">
+                    <button class="icon-btn"><i class="fas fa-random"></i></button>
+                    <button class="icon-btn"><i class="fas fa-step-backward"></i></button>
+                    <button class="play-pause-btn" id="masterPlay"><i class="fas fa-play"></i></button>
+                    <button class="icon-btn"><i class="fas fa-step-forward"></i></button>
+                    <button class="icon-btn"><i class="fas fa-redo-alt"></i></button>
+                </div>
+                <div class="playback-bar">
+                    <span class="time current-time" id="currentTime">0:00</span>
+                    <input type="range" min="0" max="100" value="0" class="progress-bar" id="myProgressBar">
+                    <span class="time total-time" id="totalDuration">0:00</span>
+                </div>
+            </div>
+
+            <!-- Extra Controls -->
+            <div class="extra-controls">
+                <button class="icon-btn"><i class="fas fa-microphone"></i></button>
+                <button class="icon-btn"><i class="fas fa-list"></i></button>
+                <button class="icon-btn"><i class="fas fa-desktop"></i></button>
+                <div class="volume-control">
+                    <button class="icon-btn"><i class="fas fa-volume-up"></i></button>
+                    <input type="range" min="0" max="100" value="100" class="volume-bar" id="volumeBar">
+                </div>
+                <button class="icon-btn"><i class="fas fa-expand-alt"></i></button>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Using script logic to handle the audio -->
+    <script src="script.js"></script>
+</body>
+</html>
